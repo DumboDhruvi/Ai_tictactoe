@@ -1,1 +1,5 @@
-pygame
+# Core engine and CLI use the Python standard library only.
+# Optional Pygame desktop GUI:
+# pygame>=2.5.0
+# Optional Streamlit web UI:
+# streamlit>=1.35.0
